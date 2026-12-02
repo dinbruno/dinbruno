@@ -26,7 +26,7 @@ Work shipped through Legendevs — custom platforms, not templates.
   <tr>
     <td width="50%" valign="top">
       <a href="https://linzmeyer-website.vercel.app/"><img src="assets/projects/linzmeyer.jpg" alt="Linzmeyer Neto Advocacia" width="100%"></a>
-      <br><b><a href="https://linzmeyer-website.vercel.app/">Linzmeyer Neto Advocacia</a></b>
+      <br><b><a href="https://linzmeyernetoadvocacia.adv.br/">Linzmeyer Neto Advocacia</a></b>
       <br>Law firm in Florianópolis and Curitiba. Tradition, innovation, and a contact flow that converts.
     </td>
     <td width="50%" valign="top">
