@@ -66,8 +66,8 @@ Work shipped through Legendevs — custom platforms, not templates.
       <br>Photograph the receipt. AI registers the warranty and warns you before it expires.
     </td>
     <td width="50%" valign="top">
-      <a href="https://portal.geniopro.com.br"><img src="assets/projects/genio-pro.jpg" alt="Gênio Pro" width="100%"></a>
-      <br><b><a href="https://portal.geniopro.com.br">Gênio Pro</a></b>
+      <a href="https://geniopro.com.br"><img src="assets/projects/genio-pro.jpg" alt="Gênio Pro" width="100%"></a>
+      <br><b><a href="https://geniopro.com.br">Gênio Pro</a></b>
       <br>Comex portal. Every shipment from origin to destination, under control.
     </td>
   </tr>
